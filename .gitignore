@@ -1,2 +1,18 @@
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Database/cache artifacts
+*.db
+
+# OS files
+.DS_Store
